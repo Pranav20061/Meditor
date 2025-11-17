@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meditor - Health Analysis</title>
+    <link rel="stylesheet" href="./css/health.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVBAR SECTION  -->
+<nav class="navbar">
+        <div class="container-fluid">
+            <div class="navbar-inner">
+                <a class="navbar-brand" href="logout.html">
+                    <img src="./images/skpng.png">
+                </a>
+                
+                <button class="navbar-toggler" type="button" id="navbarToggle">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                                                <li class="nav-item">
+                            <a class="nav-link" href="consult.html">Consult Online</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="healthanalysis.html">Health Analysis</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="medicine.html">Medicine</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nearestclinic.html">Nearest Clinic</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="selfcheck.html">Self-Checks</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="support.html">Support</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="doctorsdashboard.html">Dashboard</a>
+                        </li>
+                    </ul>
+                    
+                    <div class="auth-buttons">
+                        <a class="nav-link" href="./signup.html"><div class="btn btn-logout">Logout</div></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="health-analysis-container">
+        <h1>Your Health History & Analysis 📈</h1>
+        <p class="subtitle">Monitor your medical history and track key health indicators with ease.</p>
+
+        <section class="analysis-section" id="vitals">
+            <h2>Current Vitals Summary</h2>
+            <div class="card-grid">
+                <div class="info-card">
+                    <h3>Blood Pressure</h3>
+                    <p>120/80 mmHg</p>
+                    <span>Normal Range</span>
+                </div>
+                <div class="info-card">
+                    <h3>Heart Rate</h3>
+                    <p>72 bpm</p>
+                    <span>Stable</span>
+                </div>
+                <div class="info-card">
+                    <h3>Blood Sugar</h3>
+                    <p>95 mg/dL</p>
+                    <span>Pre-meal value</span>
+                </div>
+                <div class="info-card">
+                    <h3>Body Temperature</h3>
+                    <p>98.6 °F (37 °C)</p>
+                    <span>Normal</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="analysis-section" id="reports">
+            <h2>Recent Reports & Documents</h2>
+            <ul class="report-list">
+                <li><a href="#">Full Blood Count (FBC) - <span class="date">Oct 25, 2025</span></a></li>
+                <li><a href="#">Lipid Panel Test - <span class="date">Sep 10, 2025</span></a></li>
+                <li><a href="#">Previous Consultation Notes - <span class="date">Aug 1, 2025</span></a></li>
+            </ul>
+            <button class="upload-button">Upload New Report</button>
+        </section>
+
+        <section class="analysis-section" id="insights">
+            <h2>AI-Powered Insights</h2>
+            <div class="insight-box">
+                <p>Based on your last three reports, your overall cholesterol levels have shown a <span class="highlight-good">minor improvement</span>. Continue with your current diet and exercise routine.</p>
+                <p class="ai-note">AI based assistance also given to users by following just few simple steps. [cite: 8]</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER  -->
+             <footer class="footer">
+        <div class="main-wrapper">
+            <p class="footer-text">&copy; 2025 MediTor. Because, We Care.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="termsandservice.html">Terms of Service</a>
+                <a href="support.html">Support</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

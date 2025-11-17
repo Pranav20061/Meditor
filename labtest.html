@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meditor - Book Lab Tests</title>
+    <link rel="stylesheet" href="css/labtest.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>Meditor – Book Lab Tests</h1>
+    <!-- <a class="link" href="nearestclinic.html" style="">X</a> -->
+</header>
+
+<!-- Booking Form -->
+<div class="container">
+
+    <h2>Patient Information</h2>
+
+    <form action="#" method="post">
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter patient's full name" required>
+
+        <label>Mobile Number</label>
+        <input type="tel" placeholder="Enter mobile number" required>
+
+        <label>Email (optional)</label>
+        <input type="email" placeholder="Enter email">
+
+        <label>Age</label>
+        <input type="number" placeholder="Enter age">
+
+        <hr><br>
+
+        <!-- Test Selection -->
+        <h2>Select Lab Tests</h2>
+
+        <div class="test-list">
+
+            <label class="test-item">
+                <input type="checkbox"> Complete Blood Count (CBC)
+            </label>
+
+            <label class="test-item">
+                <input type="checkbox"> Full Body Check
+            </label>
+
+            <label class="test-item">
+                <input type="checkbox"> Thyroid Profile (TSH)
+            </label>
+
+            <label class="test-item">
+                <input type="checkbox"> Liver Function Test (LFT)
+            </label>
+
+            <label class="test-item">
+                <input type="checkbox"> Lipid Profile
+            </label>
+
+            <label class="test-item">
+                <input type="checkbox"> Blood Sugar (Fasting)
+            </label>
+
+        </div>
+
+        <hr><br>
+
+        <!-- Packages -->
+        <h2>Select Package (optional)</h2>
+
+        <label class="radio-group"><input type="radio" name="package"> Basic Health Package</label>
+        <label class="radio-group"><input type="radio" name="package"> Premium Full Body Package</label>
+        <label class="radio-group"><input type="radio" name="package"> Advanced Complete Health Package</label>
+
+        <hr><br>
+
+        <!-- Collection Type -->
+        <h2>Sample Collection Type</h2>
+
+        <label class="radio-group"><input type="radio" name="collection" checked> Home Sample Collection</label>
+        <label class="radio-group"><input type="radio" name="collection"> Visit Lab</label>
+
+        <hr><br>
+
+        <!-- Address -->
+        <h2>Address & Schedule</h2>
+
+        <label>Address</label>
+        <textarea placeholder="Enter your full address"></textarea>
+
+        <label>Preferred Date</label>
+        <input type="date" required>
+
+        <label>Preferred Time Slot</label>
+        <select>
+            <option>09:00 - 11:00 AM</option>
+            <option>11:00 - 1:00 PM</option>
+            <option>1:00 - 3:00 PM</option>
+            <option>3:00 - 5:00 PM</option>
+            <option>5:00 - 7:00 PM</option>
+        </select>
+
+        <label>Additional Notes</label>
+        <textarea placeholder="Any health notes or lab instructions"></textarea>
+
+        <button type="submit" class="submit-btn">Confirm Booking</button>
+
+    </form>
+</div>
+
+<!-- Footer -->
+<footer>
+    © 2025 Meditor Healthcare — All Rights Reserved
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+ :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --accent: #0b74de;
+      --muted: #6b7280;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: #111827;
+      line-height: 1.7;
+    }
+
+    header {
+      background: var(--card);
+      padding: 24px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+    }
+
+    header h1 {
+      margin: 0;
+      color: var(--accent);
+      font-size: 26px;
+    }
+
+    header p {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+    }
+
+    h2 {
+      color: var(--accent);
+      margin-top: 30px;
+      font-size: 20px;
+    }
+
+    p {
+      color: #333;
+    }
+
+    ul {
+      margin: 10px 0 20px;
+      padding-left: 20px;
+      color: #333;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+      margin-top: 40px;
+      font-size: 13px;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px;
+      }
+    }

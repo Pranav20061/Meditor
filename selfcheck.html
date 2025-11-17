@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meditor | Self Check</title>
+  <link rel="stylesheet" href="./css/selfcheck.css">
+</head>
+<body>
+       <!-- NAV BAR  -->
+
+     <nav class="navbar">
+        <div class="container-fluid">
+            <div class="navbar-inner">
+                <a class="navbar-brand" href="logout.html">
+                    <img src="./images/skpng.png">
+                </a>
+                
+                <button class="navbar-toggler" type="button" id="navbarToggle">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="consult.html">Consult Online</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="healthanalysis.html">Health Analysis</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="medicine.html">Medicine</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nearestclinic.html">Nearest Clinic</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="selfcheck.html">Self-Checks</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="support.html">Support</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="doctorsdashboard.html">Dashboard</a>
+                        </li>
+                    </ul>
+                    
+                    <div class="auth-buttons">
+                        <a class="nav-link" href="./signup.html"><div class="btn btn-logout">Logout</div></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- MAIN CONTENT  -->
+
+  <main>
+    <h2>Health Self-Assessment</h2>
+    <form>
+      <div class="question">
+        <p>1. Do you have a fever or chills?</p>
+        <div class="options">
+          <label><input type="radio" name="fever" /> Yes</label>
+          <label><input type="radio" name="fever" /> No</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>2. Are you experiencing cough or sore throat?</p>
+        <div class="options">
+          <label><input type="radio" name="cough" /> Yes</label>
+          <label><input type="radio" name="cough" /> No</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>3. Do you feel tired or have body pain?</p>
+        <div class="options">
+          <label><input type="radio" name="tired" /> Yes</label>
+          <label><input type="radio" name="tired" /> No</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>4. Have you lost your sense of taste or smell recently?</p>
+        <div class="options">
+          <label><input type="radio" name="taste" /> Yes</label>
+          <label><input type="radio" name="taste" /> No</label>
+        </div>
+      </div>
+
+      <div class="question">
+        <p>5. Are you experiencing difficulty breathing or chest pain?</p>
+        <div class="options">
+          <label><input type="radio" name="breathing" /> Yes</label>
+          <label><input type="radio" name="breathing" /> No</label>
+        </div>
+      </div>
+
+      <button type="submit" class="btn1">Submit</button>
+    </form>
+
+    <div class="result-box">
+      <p><strong>Note:</strong> This tool is for preliminary guidance only. For severe or persistent symptoms, please contact a medical professional immediately or visit the nearest Meditor Clinic.</p>
+    </div>
+  </main>
+  
+  <!-- FOOTER  -->
+
+      <footer class="footer">
+        <div class="main-wrapper">
+            <p class="footer-text">&copy; 2025 MediTor. Because, We Care.</p>
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="termsandservice.html">Terms of Service</a>
+                <a href="support.html">Support</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
